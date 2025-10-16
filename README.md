@@ -21,7 +21,16 @@ I'm Manolo, I'm a motivated and passionate Frontend Developer from <img src="htt
 
 I like to experiment new technologies, automatize and improve the companies processes with digital applications designing dedicated UI/UX. My experience gives me a solid foundation of problem solving and agile skills. 
 
-My goal is to build and share Arke, the unified low-code framework what we created to shape next-gen application for unleash your creativity and vision. 
+### 🦆 Arkemis Community
+
+Arkemis Community is a space for developers who want to learn, build, and grow together.
+From coding nights to technical discussions, we connect curious minds who believe that sharing knowledge is the fastest way to improve.
+
+Join it here: [Discord](https://discord.gg/zAjmZYHXp7)
+
+### 💻 Arke open-source project
+
+My goal is to build and share Arke, a backend-as-a-service written in Elixir to created a next-gen application for unleash your creativity and vision. 
 
 Disover the project: 
 - Website: [https://arkehub.com](https://arkehub.com)
