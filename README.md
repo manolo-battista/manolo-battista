@@ -23,12 +23,12 @@ I like to experiment new technologies, automatize and improve the companies proc
 
 ### 🦆 Arkemis Community
 
+[https://arkemis.it](https://arkemis.it)
+
 Arkemis Community is a space for developers who want to learn, build, and grow together.
 From coding nights to technical discussions, we connect curious minds who believe that sharing knowledge is the fastest way to improve.
 
 Join it here: [Discord](https://discord.gg/zAjmZYHXp7)
-
-- Website: [https://arkemis.it](https://arkemis.it)
 
 ### 💻 Arke open-source project
 
