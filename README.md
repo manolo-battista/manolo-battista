@@ -28,13 +28,15 @@ From coding nights to technical discussions, we connect curious minds who believ
 
 Join it here: [Discord](https://discord.gg/zAjmZYHXp7)
 
+- Website: [https://arkemis.it](https://arkemis.it)
+
 ### 💻 Arke open-source project
 
 My goal is to build and share Arke, a backend-as-a-service written in Elixir to created a next-gen application for unleash your creativity and vision. 
 
 Disover the project: 
 - Website: [https://arkehub.com](https://arkehub.com)
-- Github repos: [https://github.com/arkemishub](https://github.com/arkemishub)
+- Github repos: [https://github.com/arkemishub](https://github.com/arkemis)
 
 ![Unleash your creativity and vision](https://github.com/arkemishub/.github/assets/81776297/b1d96acf-d298-4b0a-85d5-bf3f0b8a4064)
 
