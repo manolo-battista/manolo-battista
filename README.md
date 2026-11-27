@@ -17,7 +17,7 @@
 </a> 
 </p>
 
-I'm Manolo, I'm a motivated and passionate Frontend Developer from <img src="https://cdn-icons-png.flaticon.com/512/323/323325.png" width="13"/> <b>Milan, Italy</b>, with an experience of more than 10 years in IoT Web Applications, Mobile Applications and Project Management. 
+I'm Manolo, I'm a motivated and passionate Frontend Developer from <img src="https://cdn-icons-png.flaticon.com/512/323/323325.png" width="13"/> <b>Milan, Italy</b>, with an experience of more than 15 years in IoT Web Applications, Mobile Applications and Project Management. 
 
 I like to experiment new technologies, automatize and improve the companies processes with digital applications designing dedicated UI/UX. My experience gives me a solid foundation of problem solving and agile skills. 
 
